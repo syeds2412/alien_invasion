@@ -105,7 +105,7 @@ class AlienInvasion:
         for row_number in range(number_rows):
         # Create the first row of aliens.
             for alien_number in range(number_aliens_x):
-                self.create_alien(alien_number, row_number)
+                self._create_alien(alien_number, row_number)
             
 
     def _create_alien(self, alien_number, row_number):
